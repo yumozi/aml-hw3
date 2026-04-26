@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Editors
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project artifacts that re-derive from `python src/run_all.py`
+# (Tracked checkpoints/runs would balloon the repo; the tokenizer
+#  is regenerated on first run.)
+checkpoints/*.pt
+checkpoints/*.pt.tmp
+runs/

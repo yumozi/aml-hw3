@@ -1,0 +1,59 @@
+========================================================================
+PROMPT: 'First Citizen:\nBefore we proceed'
+(temp=0.9, top_k=40)
+------------------------------------------------------------------------
+First Citizen:
+Before we proceed a poison much in this rage.
+My lords, sir; we'll brought my nurse to read
+An thy report in the king's breaks in keep,
+As I have done the hour inform'd.
+
+LADY ANNE:
+O, I revenge you, as I had been bearing,
+We'll curn you have accused in my victor!
+And to the wilt King by the point,
+So leave down.
+
+AUTOLYCUS:
+May me think,
+Is your
+
+========================================================================
+PROMPT: 'ROMEO:\nBut soft, what light'
+(temp=0.9, top_k=40)
+------------------------------------------------------------------------
+ROMEO:
+But soft, what lights, I have croad'd.
+
+QUEEN ELIZABETH:
+Waves so inclown. I am moved to Richard;
+And by the word of Warwick, if I do. I
+
+KING RICHARD II:
+What case I will; I sick the tribunes
+When you may have so fair. The word of men:
+You put thy words, then pursed so freshind;
+And found the common of foul of gave it.
+
+QUEEN MARGARET:
+Year will I will
+
+========================================================================
+PROMPT: 'To be, or not to be'
+(temp=0.9, top_k=40)
+------------------------------------------------------------------------
+To be, or not to be away.
+Dis hence, murderer, let these part'sty sentence,
+In this tongue's view the lag of Rome.
+
+First Murderer:
+Come, that I should strong to give me follow:
+That it do report you the country-blike,
+In win our renight and breathes, break appear.
+
+JULIET:
+Tell me, and even here praits; I will say, for I
+fall me.
+
+Sentian:
+O, sir, what,

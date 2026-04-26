@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip list *)",
+      "Bash(python tokenizer.py)",
+      "Bash(PYTHONIOENCODING=utf-8 python tokenizer.py)",
+      "Bash(PYTHONIOENCODING=utf-8 python data.py)",
+      "Bash(PYTHONIOENCODING=utf-8 python model.py)",
+      "Bash(python -c \"import tqdm; print\\(tqdm.__version__\\)\")",
+      "Bash(PYTHONIOENCODING=utf-8 python run_all.py)",
+      "Bash(PYTHONIOENCODING=utf-8 python run_all.py --skip-existing)",
+      "Bash(python -c ' *)"
+    ]
+  }
+}

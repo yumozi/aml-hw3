@@ -1,0 +1,5 @@
+torch>=2.0
+numpy
+matplotlib
+tokenizers>=0.13
+tqdm
